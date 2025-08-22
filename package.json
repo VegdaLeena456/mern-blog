@@ -1,0 +1,7 @@
+{
+  "name": "mern-blog-root",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\""
+  }
+}
