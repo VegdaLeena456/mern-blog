@@ -70,5 +70,4 @@ It allows users to **create, read, update, and delete (CRUD)** blog posts.
 
 Project by [Leena Vegda](https://github.com/VegdaLeena456)
 
-```
 
